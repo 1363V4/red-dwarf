@@ -5,7 +5,7 @@ import logging
 from pathlib import Path
 from time import asctime
 
-import rd
+import red_dwarf as rd
 from pages import (
     ESSAY_BOTTLE,
     ESSAY_DATASTAR,

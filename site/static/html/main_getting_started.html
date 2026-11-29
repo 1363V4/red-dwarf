@@ -12,7 +12,7 @@
         and copy the code in a file named <code>rd.py</code>.
     </p>
     <strong>That's it!</strong>
-    <p>You can now use Red Dwarf with <code>import rd</code></p>
+    <p>You can now use Red Dwarf with <code>import red_dwarf as rd</code></p>
 
     <h2>Your first app</h2>
     <p>
@@ -22,7 +22,7 @@
     <p>We'll go step by step</p>
     <details advanced>
         <summary>Give me the full code</summary>
-        <pre class="language-python"><code>import rd
+        <pre class="language-python"><code>import red_dwarf as rd
 
 &#64;rd.get(&quot;/&quot;)
 async def hello(request):
@@ -71,7 +71,7 @@ if __name__ == &quot;__main__&quot;:
     </code></pre>
     </details>
     <p>Let's start with a welcome page.</p>
-    <pre class="language-python"><code>import rd
+    <pre class="language-python"><code>import red_dwarf as rd
 
 &#64;rd.get(&quot;/&quot;)
 async def hello(request):
