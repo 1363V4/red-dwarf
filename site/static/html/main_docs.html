@@ -80,7 +80,7 @@ async def process_form(request):
         A common use case is to "reject" requests that don't have a security token:
         <pre class="language-python">
         <code>
-@before_request
+@rd.before_request
 def check_token(request):
     if not request.cookies.get("secret_key"):
         return rd.redirect("/")</code>
